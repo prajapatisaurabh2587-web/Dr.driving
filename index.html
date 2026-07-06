@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Dr Driving Clone</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="app">
+    <h1>Dr Driving Clone</h1>
+
+    <div id="hud">
+      <div class="hud-box">
+        <div class="hud-label">Score</div>
+        <div class="hud-value" id="score">0</div>
+      </div>
+      <div class="hud-box">
+        <div class="hud-label">Best</div>
+        <div class="hud-value" id="best">0</div>
+      </div>
+      <div class="hud-box">
+        <div class="hud-label">Speed</div>
+        <div class="hud-value" id="speedout">0</div>
+      </div>
+      <div class="hud-box">
+        <div class="hud-label">Lives</div>
+        <div class="hud-value" id="lives">3</div>
+      </div>
+    </div>
+
+    <div id="game-wrap">
+      <canvas id="game" width="360" height="560"></canvas>
+
+      <div id="overlay" class="hidden">
+        <div id="overlay-card">
+          <div id="overlay-title">Crashed</div>
+          <div id="overlay-score"></div>
+          <button id="restartBtn">Restart</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="controls">
+      <button id="leftBtn" class="ctrl-btn">&#8592;</button>
+      <button id="brakeBtn" class="ctrl-btn wide">Brake</button>
+      <button id="gasBtn" class="ctrl-btn wide">Gas</button>
+      <button id="rightBtn" class="ctrl-btn">&#8594;</button>
+    </div>
+
+    <p id="help">
+      Use arrow keys (&#8592; &#8593; &#8594; &#8595;) or the on-screen buttons.
+      Left/Right change lanes, Up/Gas speeds up, Down/Brake slows down.
+      Avoid the oncoming traffic. You have 3 lives.
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
